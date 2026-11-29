@@ -109,7 +109,7 @@ namespace LetsDash.UI
 
         public async Task ShowEndGamePanel(bool isVictory)
         {
-            await Task.Delay(2000);
+
             SetActiveSafe(panelEndGame, true);
 
             if (textEndGameTitle != null)

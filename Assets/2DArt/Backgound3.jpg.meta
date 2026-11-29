@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 5d82c9cd1345efe4da75f1750355a9f4
+guid: 7418aee117ce15047bac243d4c6aaae0
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8045360313744895355
-    second: Backgound_0
+      213: -700670777888809569
+    second: Backgound3_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -113,7 +113,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Backgound_0
+      name: Backgound3_0
       rect:
         serializedVersion: 2
         x: 0
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 582d539bb63295090800000000000000
-      internalID: -8045360313744895355
+      spriteID: f9dd07bc3a7b646f0800000000000000
+      internalID: -700670777888809569
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Backgound_0: -8045360313744895355
+      Backgound3_0: -700670777888809569
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

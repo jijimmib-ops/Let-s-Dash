@@ -479,7 +479,7 @@ Canvas:
   m_GameObject: {fileID: 53628490}
   m_Enabled: 1
   serializedVersion: 3
-  m_RenderMode: 1
+  m_RenderMode: 0
   m_Camera: {fileID: 2083912040}
   m_PlaneDistance: 100
   m_PixelPerfect: 0
@@ -633,7 +633,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: -99
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -8045360313744895355, guid: 5d82c9cd1345efe4da75f1750355a9f4, type: 3}
+  m_Sprite: {fileID: -700670777888809569, guid: 7418aee117ce15047bac243d4c6aaae0, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1722,7 +1722,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: -99
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -8045360313744895355, guid: 5d82c9cd1345efe4da75f1750355a9f4, type: 3}
+  m_Sprite: {fileID: -700670777888809569, guid: 7418aee117ce15047bac243d4c6aaae0, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -4518,7 +4518,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4278769937157128732, guid: 6ac039cd711616c439ce2ccb2b4b7fb6, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -9720.001
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4278769937157128732, guid: 6ac039cd711616c439ce2ccb2b4b7fb6, type: 3}
       propertyPath: m_LocalRotation.w
@@ -5040,7 +5040,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4278769937157128732, guid: 6ac039cd711616c439ce2ccb2b4b7fb6, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -9720.001
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4278769937157128732, guid: 6ac039cd711616c439ce2ccb2b4b7fb6, type: 3}
       propertyPath: m_LocalRotation.w
